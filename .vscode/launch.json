@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PruebaFabianMillarApplication<Prueba_Fabian_millar>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.Prueba_Fabian_millar.PruebaFabianMillarApplication",
+            "projectName": "Prueba_Fabian_millar",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
